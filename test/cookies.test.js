@@ -56,6 +56,8 @@ describe('Cookies', () => {
 		it('should return null for malformed headers', () => {
 			expect(parseSetCookieHeader('malformed', url)).to.eql(null);
 			expect(parseSetCookieHeader('=nameless', url)).to.eql(null);
+			expect(parseSetCookieHeader('=', url)).to.eql(null);
+			expect(parseSetCookieHeader('', url)).to.eql(null);
 		});
 
 		it('should accept a Domain covering the request host', () => {
