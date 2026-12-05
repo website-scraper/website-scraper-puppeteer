@@ -6,11 +6,39 @@
 # website-scraper-puppeteer
 Plugin for [website-scraper](https://github.com/website-scraper/node-website-scraper) which returns html for dynamic websites using [puppeteer](https://github.com/puppeteer/puppeteer).
 
-## Sponsors
-Maintenance of this project is made possible by all the [contributors](https://github.com/website-scraper/website-scraper-puppeteer/graphs/contributors) and [sponsors](https://github.com/sponsors/s0ph1e).
-If you'd like to sponsor this project and have your avatar or company logo appear below [click here](https://github.com/sponsors/s0ph1e). 💖
+## Sponsorship
 
-<!-- sponsors --><a href="https://github.com/aivus"><img src="https:&#x2F;&#x2F;github.com&#x2F;aivus.png" width="60px" alt="User avatar: Illia Antypenko" /></a><a href="https://github.com/swissspidy"><img src="https:&#x2F;&#x2F;github.com&#x2F;swissspidy.png" width="60px" alt="User avatar: Pascal Birchler" /></a><a href="https://github.com/itscarlosrufo"><img src="https:&#x2F;&#x2F;github.com&#x2F;itscarlosrufo.png" width="60px" alt="User avatar: Carlos Rufo" /></a><a href="https://github.com/francescamarano"><img src="https:&#x2F;&#x2F;github.com&#x2F;francescamarano.png" width="60px" alt="User avatar: Francesca Marano" /></a><a href="https://github.com/github"><img src="https:&#x2F;&#x2F;github.com&#x2F;github.png" width="60px" alt="User avatar: GitHub" /></a><a href="https://github.com/Belrestro"><img src="https:&#x2F;&#x2F;github.com&#x2F;Belrestro.png" width="60px" alt="User avatar: Andrew Vorobiov" /></a><a href="https://github.com/Effiezhu"><img src="https:&#x2F;&#x2F;github.com&#x2F;Effiezhu.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/madebyyusuf"><img src="https:&#x2F;&#x2F;github.com&#x2F;madebyyusuf.png" width="60px" alt="User avatar: Yusuf" /></a><!-- sponsors -->
+Maintenance of this project is made possible by all the [contributors](https://github.com/website-scraper/node-website-scraper/graphs/contributors) and [sponsors](https://github.com/sponsors/s0ph1e). If you'd like to sponsor this project and have your logo appear below click [here](https://github.com/sponsors/s0ph1e) 💖
+
+### Platinum sponsors
+
+<table>
+    <tr>
+        <td width="268">
+            <a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=scraper_github_sponsorship" target="_blank" title="Ethically sourced residential proxy infrastructure powering web scraping and AI agents">
+                <img src="https://raw.githubusercontent.com/website-scraper/website-scraper-puppeteer/master/images/sponsors/byteful.svg">
+            </a>
+        </td>
+        <td>
+            <a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=scraper_github_sponsorship" target="_blank">Byteful</a> supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code PUPPETSCRAPER10: 10% off residential proxies.
+        </td>
+    </tr>
+    <tr>
+        <td width="268">
+            <a href="https://www.rapidproxy.io/?ref=scrap" target="_blank" title="RapidProxy — Reliable Proxies for Web Scraping">
+                <img src="https://raw.githubusercontent.com/website-scraper/website-scraper-puppeteer/master/images/sponsors/rapidproxy.png" height="100px">
+            </a>
+        </td>
+        <td>
+            Power your website scraping projects with <a href="https://www.rapidproxy.io/?ref=scrap" target="_blank">RapidProxy's</a> 90M+ residential IPs across 195+ countries. Traffic never expires.
+            Get 10% OFF with code RAPID10.
+        </td>
+    </tr>
+</table>
+
+### Sponsors
+
+<!-- sponsors --><a href="https://github.com/aivus"><img src="https:&#x2F;&#x2F;github.com&#x2F;aivus.png" width="60px" alt="User avatar: Illia Antypenko" /></a><a href="https://github.com/swissspidy"><img src="https:&#x2F;&#x2F;github.com&#x2F;swissspidy.png" width="60px" alt="User avatar: Pascal Birchler" /></a><a href="https://github.com/itscarlosrufo"><img src="https:&#x2F;&#x2F;github.com&#x2F;itscarlosrufo.png" width="60px" alt="User avatar: Carlos Rufo" /></a><a href="https://github.com/francescamarano"><img src="https:&#x2F;&#x2F;github.com&#x2F;francescamarano.png" width="60px" alt="User avatar: Francesca Marano" /></a><a href="https://github.com/github"><img src="https:&#x2F;&#x2F;github.com&#x2F;github.png" width="60px" alt="User avatar: GitHub" /></a><a href="https://github.com/Belrestro"><img src="https:&#x2F;&#x2F;github.com&#x2F;Belrestro.png" width="60px" alt="User avatar: Andrew Vorobiov" /></a><a href="https://github.com/Effiezhu"><img src="https:&#x2F;&#x2F;github.com&#x2F;Effiezhu.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/madebyyusuf"><img src="https:&#x2F;&#x2F;github.com&#x2F;madebyyusuf.png" width="60px" alt="User avatar: Yusuf" /></a><a href="https://github.com/Alex-Byteful"><img src="https:&#x2F;&#x2F;github.com&#x2F;Alex-Byteful.png" width="60px" alt="User avatar: Alex-Byteful" /></a><a href="https://github.com/Proxy-Network-RS"><img src="https:&#x2F;&#x2F;github.com&#x2F;Proxy-Network-RS.png" width="60px" alt="User avatar: Mescent Network Inc" /></a><!-- sponsors -->
 
 ## Requirements
 * nodejs version >= 20
