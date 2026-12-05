@@ -35,7 +35,7 @@
   },
   "scripts": {
     "test": "c8 --all --reporter=text --reporter=lcov mocha --recursive --timeout 15000",
-    "eslint": "eslint lib/**"
+    "eslint": "eslint lib test"
   },
   "repository": {
     "type": "git",
