@@ -13,7 +13,7 @@ describe('Puppeteer plugin test', () => {
 	let result, content, server;
 
 	before('start webserver', () => server = startWebserver(SERVE_WEBSITE_PORT));
-	after('stop webserver', () => server.close())
+	after('stop webserver', () => server.close());
 
 	describe('Dynamic content', () => {
 		before('scrape website', async () => {
@@ -291,7 +291,7 @@ function startRedirectingWebserver (port) {
 	return server.listen(port);
 }
 
-function startWebserver(port = 3000) {
+function startWebserver (port = 3000) {
 	const serve = serveStatic('./test/mock', {'index': ['index.html']});
 	const server = http.createServer(function onRequest (req, res) {
 		// Serve the CJK page the same way as the website from #103: utf-8 is
@@ -301,8 +301,8 @@ function startWebserver(port = 3000) {
 			res.end(fs.readFileSync('./test/mock/cjk.html'));
 			return;
 		}
-		serve(req, res, finalhandler(req, res))
+		serve(req, res, finalhandler(req, res));
 	});
 
-	return server.listen(port)
+	return server.listen(port);
 }
